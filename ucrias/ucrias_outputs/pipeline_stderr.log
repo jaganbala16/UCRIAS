@@ -1,0 +1,24 @@
+C:\Users\jagan\Agent\ucrias\ucrias_main.py:28: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  rec = {"time": datetime.datetime.utcnow().isoformat()+"Z", "agent": agent_name, "message": message, "payload": payload or {}}
+C:\Users\jagan\Agent\ucrias\ucrias_main.py:28: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  rec = {"time": datetime.datetime.utcnow().isoformat()+"Z", "agent": agent_name, "message": message, "payload": payload or {}}
+C:\Users\jagan\Agent\ucrias\ucrias_main.py:28: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  rec = {"time": datetime.datetime.utcnow().isoformat()+"Z", "agent": agent_name, "message": message, "payload": payload or {}}
+C:\Users\jagan\Agent\ucrias\agents\analyzer.py:12: FutureWarning: Passing literal json to 'read_json' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  agg_df = pd.read_json(agg_json, orient='records')
+C:\Users\jagan\Agent\ucrias\ucrias_main.py:28: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  rec = {"time": datetime.datetime.utcnow().isoformat()+"Z", "agent": agent_name, "message": message, "payload": payload or {}}
+C:\Users\jagan\Agent\ucrias\tools\ml_tools.py:26: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  dfz['temp_lag1'] = dfz['avg_temp'].shift(1).fillna(method='bfill')
+C:\Users\jagan\Agent\ucrias\tools\ml_tools.py:27: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  dfz['temp_lag24'] = dfz['avg_temp'].shift(24).fillna(method='bfill')
+C:\Users\jagan\Agent\ucrias\agents\analyzer.py:19: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  dfz['temp_lag1'] = dfz['avg_temp'].shift(1).fillna(method='bfill')
+C:\Users\jagan\Agent\ucrias\agents\analyzer.py:20: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  dfz['temp_lag24'] = dfz['avg_temp'].shift(24).fillna(method='bfill')
+C:\Users\jagan\Agent\ucrias\ucrias_main.py:28: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  rec = {"time": datetime.datetime.utcnow().isoformat()+"Z", "agent": agent_name, "message": message, "payload": payload or {}}
+C:\Users\jagan\Agent\ucrias\ucrias_main.py:28: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  rec = {"time": datetime.datetime.utcnow().isoformat()+"Z", "agent": agent_name, "message": message, "payload": payload or {}}
+C:\Users\jagan\Agent\ucrias\ucrias_main.py:97: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump({"generated_at":str(__import__("datetime").datetime.utcnow()), "longterm_count": len(lt), "traces": len(tracer.traces)}, f, indent=2)

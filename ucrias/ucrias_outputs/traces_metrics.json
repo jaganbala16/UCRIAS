@@ -1,0 +1,121 @@
+{
+  "traces": [
+    {
+      "time": "2025-11-27T17:08:50.854475Z",
+      "agent": "Coordinator",
+      "message": "Received message",
+      "payload": {
+        "from": "user",
+        "id": "1cdd72e1-bf6a-43d9-8393-a664835c47c5"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.854500Z",
+      "agent": "Coordinator",
+      "message": "Processing message",
+      "payload": {
+        "id": "1cdd72e1-bf6a-43d9-8393-a664835c47c5"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.854563Z",
+      "agent": "DataCollector",
+      "message": "Received message",
+      "payload": {
+        "from": "Coordinator",
+        "id": "cd221b06-4763-469a-afd6-7ec33d783e08"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.854577Z",
+      "agent": "DataCollector",
+      "message": "Processing message",
+      "payload": {
+        "id": "cd221b06-4763-469a-afd6-7ec33d783e08"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.854586Z",
+      "agent": "DataCollector",
+      "message": "Calling tool",
+      "payload": {
+        "tool": "load_sensor_data"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.877990Z",
+      "agent": "DataCollector",
+      "message": "Calling tool",
+      "payload": {
+        "tool": "aggregate_zone_temperatures"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.897996Z",
+      "agent": "DataCollector",
+      "message": "Calling tool",
+      "payload": {
+        "tool": "memory_write_session"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.918767Z",
+      "agent": "ClimateAnalyzer",
+      "message": "Received message",
+      "payload": {
+        "from": "DataCollector",
+        "id": "1c8d6f17-458c-4fc3-8727-1baa066b566d"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.918778Z",
+      "agent": "ClimateAnalyzer",
+      "message": "Processing message",
+      "payload": {
+        "id": "1c8d6f17-458c-4fc3-8727-1baa066b566d"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:50.935693Z",
+      "agent": "ClimateAnalyzer",
+      "message": "Calling tool",
+      "payload": {
+        "tool": "train_prediction_model"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:51.019117Z",
+      "agent": "ClimateAnalyzer",
+      "message": "Calling tool",
+      "payload": {
+        "tool": "run_prediction_model"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:51.022001Z",
+      "agent": "ClimateAnalyzer",
+      "message": "Calling tool",
+      "payload": {
+        "tool": "memory_write_longterm"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:51.040015Z",
+      "agent": "DataCollector",
+      "message": "Received message",
+      "payload": {
+        "from": "ClimateAnalyzer",
+        "id": "bbd67f2d-fb78-4e74-9f35-0369b0ead95f"
+      }
+    },
+    {
+      "time": "2025-11-27T17:08:51.040038Z",
+      "agent": "DataCollector",
+      "message": "Processing message",
+      "payload": {
+        "id": "bbd67f2d-fb78-4e74-9f35-0369b0ead95f"
+      }
+    }
+  ],
+  "metrics": {}
+}
